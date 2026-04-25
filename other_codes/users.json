@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "38f480a8-608d-41b4-b952-70df05c04a05",
+      "name": "Amritha",
+      "age": 53,
+      "dob": "1993-01-12",
+      "email": "sahaana.sg@gmail.com",
+      "password": "fc4a1af9cc4b1f45465bc8899ba6333737ac942e5e7f8877a3c4068e42739ac6",
+      "role": "patient",
+      "created_at": "2026-03-26T21:04:00.284448"
+    }
+  ],
+  "reports": [],
+  "doctor_patient_relationships": [],
+  "notifications": []
+}

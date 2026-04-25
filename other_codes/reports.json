@@ -1,0 +1,17 @@
+[
+    {
+        "report_id": "6b39642b-3099-4546-ae5e-06c0181505f6",
+        "user_email": "sahaana.sg@gmail.com",
+        "patient_name": "Amritha",
+        "date": "2025-09-28",
+        "overall_grade": "Mild",
+        "details": [
+            {
+                "Fracture Number": 1,
+                "Grade": 3,
+                "Grade Text": "Severe",
+                "Displacement (mm)": 0.7,
+                "Joint Involvement": "Yes",
+                "Soft Tissue Injury": "Mild",
+                "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+                "Detection Confidence (%)": 

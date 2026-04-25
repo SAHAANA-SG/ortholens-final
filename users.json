@@ -1,0 +1,3424 @@
+{
+  "users": [
+    {
+      "id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "name": "Amritha",
+      "age": 10,
+      "dob": "2025-09-28",
+      "email": "sahaana.sg@gmail.com",
+      "password": "baf82055f2c5b3c2f7c3f2493e2ee880fdc11968126273d0751596796376ea0b",
+      "role": "patient",
+      "created_at": "2025-09-28T20:21:09.028067",
+      "patients": null,
+      "short_id": "P001"
+    },
+    {
+      "id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "name": "Lakshmi",
+      "age": 30,
+      "dob": "1995-01-31",
+      "email": "2224047@saec.ac.in",
+      "password": "baf82055f2c5b3c2f7c3f2493e2ee880fdc11968126273d0751596796376ea0b",
+      "role": "doctor",
+      "created_at": "2025-09-28T20:34:57.080830",
+      "patients": [],
+      "short_id": "D001"
+    },
+    {
+      "id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "name": "Anika",
+      "age": 15,
+      "dob": "2010-01-15",
+      "email": "abc@gmail.com",
+      "password": "baf82055f2c5b3c2f7c3f2493e2ee880fdc11968126273d0751596796376ea0b",
+      "role": "patient",
+      "created_at": "2025-09-28T20:38:09.421786",
+      "patients": null,
+      "short_id": "P002"
+    },
+    {
+      "id": "fe5a854a-3d24-42f2-bb82-658c415df9bf",
+      "name": "Guru",
+      "age": 40,
+      "dob": "1985-01-25",
+      "email": "gurunath@gmail.com",
+      "password": "b7b740f4a0a1ff37e44086f74949b6b3cc6b81431669e33c9b68e66428099b4c",
+      "role": "patient",
+      "created_at": "2025-10-02T14:29:02.286467",
+      "short_id": "P003"
+    }
+  ],
+  "reports": [
+    {
+      "id": "b13bc90d-6438-4d1b-b690-3ad8d647109f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 2,
+          "Grade Text": "Moderate",
+          "Displacement (mm)": 3.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Orthopedic consultation for possible fixation",
+          "Detection Confidence (%)": 81.24,
+          "Bounding Box": [
+            152,
+            228,
+            193,
+            295
+          ],
+          "Report Text": "Fracture 1 - Grade 2 (Moderate)\nDisplacement: 3.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Orthopedic consultation for possible fixation\nDetection Confidence: 81.24%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 3.4,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 90.74,
+          "Bounding Box": [
+            255,
+            338,
+            322,
+            413
+          ],
+          "Report Text": "Fracture 2 - Grade 3 (Severe)\nDisplacement: 3.4 mm\nJoint Involvement: Yes\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 90.74%"
+        }
+      ],
+      "created_at": "2025-09-28T20:21:46.542682",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "e89df1ea-968f-4a40-92f8-2d7d52f5ad56",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-09-28T20:30:00.458640",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "2661a30d-ba92-4b03-9b14-102f201fb1e4",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-09-28T20:30:16.076691",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "9cbbcd4c-3c2a-48ef-a856-7f6a613e41e4",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 2.9,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "Moderate",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 91.2,
+          "Bounding Box": [
+            149,
+            302,
+            225,
+            337
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 2.9 mm\nJoint Involvement: Yes\nSoft Tissue Injury: Moderate\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 91.2%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 2.1,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "Severe",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 92.56,
+          "Bounding Box": [
+            151,
+            237,
+            215,
+            276
+          ],
+          "Report Text": "Fracture 2 - Grade 3 (Severe)\nDisplacement: 2.1 mm\nJoint Involvement: Yes\nSoft Tissue Injury: Severe\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 92.56%"
+        }
+      ],
+      "created_at": "2025-09-28T20:30:25.613426",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "95d6f924-6088-47e0-b2a4-6048760551ab",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 4.1,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 73.83,
+          "Bounding Box": [
+            266,
+            261,
+            303,
+            340
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 4.1 mm\nJoint Involvement: Yes\nSoft Tissue Injury: Mild\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 73.83%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 1.7,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 85.11,
+          "Bounding Box": [
+            291,
+            112,
+            356,
+            188
+          ],
+          "Report Text": "Fracture 2 - Grade 3 (Severe)\nDisplacement: 1.7 mm\nJoint Involvement: Yes\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 85.11%"
+        }
+      ],
+      "created_at": "2025-09-28T20:33:49.340401",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "968dcc93-6d45-4482-a551-01761e618098",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-09-28T20:36:20.731960",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "31dfd9c7-3cba-4376-a7bc-8766691eda23",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 5.7,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 63.3,
+          "Bounding Box": [
+            256,
+            244,
+            324,
+            289
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 5.7 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 63.3%"
+        }
+      ],
+      "created_at": "2025-09-28T20:36:35.014445",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "94610942-e32d-453f-8fa9-915c4e060825",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-09-28T21:03:06.163800",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "63e0548a-3d18-4b31-ae89-bce7afec72ad",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "patient_age": 10,
+      "patient_dob": "2025-09-28",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-09-28T21:03:14.392729",
+      "reviewed": false,
+      "doctor_notes": ""
+    },
+    {
+      "id": "bbea4136-5bb8-4127-bde0-89fce70f8983",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.2,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.2 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-28T21:26:27.946096",
+      "reviewed": false
+    },
+    {
+      "id": "12b41fa7-938f-49f4-903f-6e042f3d5d86",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 5.6,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 51.99,
+          "Bounding Box": [
+            1127,
+            719,
+            1300,
+            854
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 5.6 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 51.99%"
+        }
+      ],
+      "created_at": "2025-09-28T21:32:45.281889",
+      "reviewed": false
+    },
+    {
+      "id": "37d13b78-fef0-4ff0-b946-0b3b199bf044",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 2,
+          "Grade Text": "Moderate",
+          "Displacement (mm)": 3.6,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Orthopedic consultation for possible fixation",
+          "Detection Confidence (%)": 62.46,
+          "Bounding Box": [
+            1178,
+            1353,
+            1289,
+            1522
+          ],
+          "Report Text": "Fracture 1 - Grade 2 (Moderate)\nDisplacement: 3.6 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Orthopedic consultation for possible fixation\nDetection Confidence: 62.46%"
+        }
+      ],
+      "created_at": "2025-09-28T21:33:11.410166",
+      "reviewed": false
+    },
+    {
+      "id": "948beb3c-bd1d-4407-8290-0376e84ed837",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 0.7,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "Moderate",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 62.46,
+          "Bounding Box": [
+            1178,
+            1353,
+            1289,
+            1522
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 0.7 mm\nJoint Involvement: Yes\nSoft Tissue Injury: Moderate\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 62.46%"
+        }
+      ],
+      "created_at": "2025-09-28T21:33:31.769916",
+      "reviewed": false
+    },
+    {
+      "id": "433d825b-b39e-4fb7-8b93-8321d86acc8c",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 2,
+          "Grade Text": "Moderate",
+          "Displacement (mm)": 3.3,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Orthopedic consultation for possible fixation",
+          "Detection Confidence (%)": 62.46,
+          "Bounding Box": [
+            1178,
+            1353,
+            1289,
+            1522
+          ],
+          "Report Text": "Fracture 1 - Grade 2 (Moderate)\nDisplacement: 3.3 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Orthopedic consultation for possible fixation\nDetection Confidence: 62.46%"
+        }
+      ],
+      "created_at": "2025-09-28T21:45:44.104628",
+      "reviewed": false
+    },
+    {
+      "id": "e4f8c5c7-6499-427b-9f21-779999efc97c",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 3.0,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 3.0 mm\nJoint Involvement: Yes\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-29T08:37:12.488831",
+      "reviewed": false
+    },
+    {
+      "id": "eaeb2087-3ad8-4568-bcaf-f9eea6abe1bb",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 4.6,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 4.6 mm\nJoint Involvement: Yes\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-29T08:38:45.376060",
+      "reviewed": false
+    },
+    {
+      "id": "e09c76a0-c3fb-42bb-90d0-091651aa0919",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 5.6,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 5.6 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-29T08:40:05.560022",
+      "reviewed": false
+    },
+    {
+      "id": "dbef1913-0620-4484-ab23-18bceb087de9",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Severe",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: Severe\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-29T09:00:20.128545",
+      "reviewed": false
+    },
+    {
+      "id": "426f0b48-c7e5-4dea-9294-3a417b30fda9",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.0,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Fracture Area Ratio": 0.0055,
+          "Aspect Ratio": 0.97,
+          "Edge Proximity": 0.217,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.0 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-09-29T10:11:07.539882",
+      "reviewed": false
+    },
+    {
+      "id": "e273de8e-f4ea-4c97-bf7e-3e31947eef7f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 51.93,
+          "Bounding Box": [
+            137,
+            338,
+            173,
+            382
+          ],
+          "Fracture Area Ratio": 0.0094,
+          "Aspect Ratio": 0.82,
+          "Edge Proximity": 0.394,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 51.93%"
+        }
+      ],
+      "created_at": "2025-10-02T11:06:16.421879",
+      "reviewed": false
+    },
+    {
+      "id": "69023942-b4b1-4e7b-803b-989ed97c2ded",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.1,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 63.08,
+          "Bounding Box": [
+            102,
+            448,
+            136,
+            475
+          ],
+          "Fracture Area Ratio": 0.0073,
+          "Aspect Ratio": 1.26,
+          "Edge Proximity": 0.151,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.1 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 63.08%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 54.65,
+          "Bounding Box": [
+            56,
+            271,
+            96,
+            324
+          ],
+          "Fracture Area Ratio": 0.0169,
+          "Aspect Ratio": 0.75,
+          "Edge Proximity": 0.229,
+          "Report Text": "Fracture 2 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 54.65%"
+        }
+      ],
+      "created_at": "2025-10-02T12:12:42.367734",
+      "reviewed": false
+    },
+    {
+      "id": "3ebef06e-c61d-4ffd-b77f-acd5f461d8ae",
+      "user_id": "fe5a854a-3d24-42f2-bb82-658c415df9bf",
+      "patient_name": "Guru",
+      "patient_email": "gurunath@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.0,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Fracture Area Ratio": 0.0055,
+          "Aspect Ratio": 0.97,
+          "Edge Proximity": 0.217,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.0 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-10-02T14:30:17.499862",
+      "reviewed": false,
+      "reviewed_at": null,
+      "reviewed_by": null
+    },
+    {
+      "id": "0198a04e-c405-4032-8bae-c9c4a4f1c88f",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 62.46,
+          "Bounding Box": [
+            1178,
+            1353,
+            1289,
+            1522
+          ],
+          "Fracture Area Ratio": 0.0028,
+          "Aspect Ratio": 0.66,
+          "Edge Proximity": 0.441,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 62.46%"
+        }
+      ],
+      "created_at": "2025-10-02T14:34:25.561622",
+      "reviewed": false
+    },
+    {
+      "id": "7170d854-6c35-42b5-8a86-dede3202013c",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.1,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 51.99,
+          "Bounding Box": [
+            1127,
+            719,
+            1300,
+            854
+          ],
+          "Fracture Area Ratio": 0.0062,
+          "Aspect Ratio": 1.28,
+          "Edge Proximity": 0.261,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.1 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 51.99%"
+        }
+      ],
+      "created_at": "2025-10-02T14:35:21.004980",
+      "reviewed": true,
+      "reviewed_at": "2025-10-03T08:44:11.206109",
+      "reviewed_by": "610389eb-c3f8-48b3-9d54-f43ef65836d4"
+    },
+    {
+      "id": "d9d69ffc-67e5-4af9-a2bb-016375249ebf",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 62.46,
+          "Bounding Box": [
+            1178,
+            1353,
+            1289,
+            1522
+          ],
+          "Fracture Area Ratio": 0.0028,
+          "Aspect Ratio": 0.66,
+          "Edge Proximity": 0.441,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 62.46%"
+        }
+      ],
+      "created_at": "2025-10-02T14:52:35.975580",
+      "reviewed": true,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "reviewed_at": "2025-10-03T09:24:20.524347",
+      "reviewed_by": "610389eb-c3f8-48b3-9d54-f43ef65836d4"
+    },
+    {
+      "id": "c838a9d7-4d29-4c43-aa95-7327fa7f4530",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.0,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "Mild",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 83.0,
+          "Bounding Box": [
+            1616,
+            741,
+            1805,
+            935
+          ],
+          "Fracture Area Ratio": 0.0055,
+          "Aspect Ratio": 0.97,
+          "Edge Proximity": 0.217,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.0 mm\nJoint Involvement: No\nSoft Tissue Injury: Mild\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 83.0%"
+        }
+      ],
+      "created_at": "2025-10-03T08:42:45.816920",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "dbcdb4d1-cae9-4e88-922e-710853ddf554",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 3,
+          "Grade Text": "Severe",
+          "Displacement (mm)": 1.1,
+          "Joint Involvement": "Yes",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Surgical intervention required, specialist referral advised",
+          "Detection Confidence (%)": 57.79,
+          "Bounding Box": [
+            70,
+            457,
+            107,
+            487
+          ],
+          "Fracture Area Ratio": 0.0095,
+          "Aspect Ratio": 1.23,
+          "Edge Proximity": 0.109,
+          "Report Text": "Fracture 1 - Grade 3 (Severe)\nDisplacement: 1.1 mm\nJoint Involvement: Yes\nSoft Tissue Injury: None\nTreatment Suggestion: Surgical intervention required, specialist referral advised\nDetection Confidence: 57.79%"
+        }
+      ],
+      "created_at": "2025-10-03T09:13:59.255813",
+      "reviewed": true,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "reviewed_at": "2025-10-10T14:17:04.579366",
+      "reviewed_by": "610389eb-c3f8-48b3-9d54-f43ef65836d4"
+    },
+    {
+      "id": "9c66716f-dfa3-4d30-83fc-c59a9e45f55f",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 51.93,
+          "Bounding Box": [
+            137,
+            338,
+            173,
+            382
+          ],
+          "Fracture Area Ratio": 0.0094,
+          "Aspect Ratio": 0.82,
+          "Edge Proximity": 0.394,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 51.93%"
+        }
+      ],
+      "created_at": "2025-10-03T09:16:35.429629",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "e26bfc4c-c08a-4d7d-a240-e6406238deaa",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 51.93,
+          "Bounding Box": [
+            137,
+            338,
+            173,
+            382
+          ],
+          "Fracture Area Ratio": 0.0094,
+          "Aspect Ratio": 0.82,
+          "Edge Proximity": 0.394,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 51.93%"
+        }
+      ],
+      "created_at": "2025-10-03T12:20:55.871988",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "31ca0adc-2049-4d1f-b638-7aa6c1745f5c",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.1,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 63.08,
+          "Bounding Box": [
+            102,
+            448,
+            136,
+            475
+          ],
+          "Fracture Area Ratio": 0.0073,
+          "Aspect Ratio": 1.26,
+          "Edge Proximity": 0.151,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.1 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 63.08%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 54.65,
+          "Bounding Box": [
+            56,
+            271,
+            96,
+            324
+          ],
+          "Fracture Area Ratio": 0.0169,
+          "Aspect Ratio": 0.75,
+          "Edge Proximity": 0.229,
+          "Report Text": "Fracture 2 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 54.65%"
+        }
+      ],
+      "created_at": "2025-10-03T12:22:36.400624",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4"
+    },
+    {
+      "id": "fa65214c-f908-46a4-9333-4f916b3be338",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Moderate",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.1,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 63.08,
+          "Bounding Box": [
+            102,
+            448,
+            136,
+            475
+          ],
+          "Fracture Area Ratio": 0.0073,
+          "Aspect Ratio": 1.26,
+          "Edge Proximity": 0.151,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.1 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 63.08%"
+        },
+        {
+          "Fracture Number": 2,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 54.65,
+          "Bounding Box": [
+            56,
+            271,
+            96,
+            324
+          ],
+          "Fracture Area Ratio": 0.0169,
+          "Aspect Ratio": 0.75,
+          "Edge Proximity": 0.229,
+          "Report Text": "Fracture 2 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 54.65%"
+        }
+      ],
+      "created_at": "2025-10-14T18:39:53.091782",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "56f2dc78-56cc-43f9-ad27-eaec13a33bdd",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:10:54.645916",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.39915335178375244,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "27ca7175-1bef-4aa9-9978-f2a17c445169",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:13:03.203713",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.39915335178375244,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "7d7057e1-a66e-4d44-a2d4-489774112738",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:44:53.091230",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.39915335178375244,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "80a35c1c-fc9a-4156-9d27-3bb2529459c2",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:48:45.136523",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.39915335178375244,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "030acdcb-f586-40e9-b005-fa87f8698068",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:48:56.746913",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.4537290930747986,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "1422e30d-fede-4715-8309-76dffd698806",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T16:49:09.664652",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.3828640878200531,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "967dad79-77fb-4f5c-8efb-66e8f0bfe99d",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T20:37:32.485799",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_confidence": 0.5783656239509583,
+      "densenet_result": "Fracture detected"
+    },
+    {
+      "id": "517c4d4c-f566-4804-b62e-52f8b612d438",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T20:38:37.388762",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "91f28c99-8468-49ce-a02a-9c366ad1c0f6",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-03T20:38:55.552302",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "7f5f0360-11f7-4366-8eb5-18836313e799",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-03T20:40:28.598048",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "3de61f81-7389-4014-a1ca-53dc647f5f1f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-03T20:51:01.419018",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "3838a0d0-c7eb-47e8-b6cb-fcb6169b47c3",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T11:55:01.744428",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "body_part_detected": null,
+      "body_part_confidence": null
+    },
+    {
+      "id": "6c3badc7-264e-4d49-a5aa-76301847abc4",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T12:02:25.732019",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "body_part_detected": null,
+      "body_part_confidence": null
+    },
+    {
+      "id": "9e02b2c7-5d4a-411b-80ea-1a01e5152cd4",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T12:02:47.549574",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "body_part_detected": null,
+      "body_part_confidence": null
+    },
+    {
+      "id": "e31f00b1-2797-4ea1-bc15-08d0f8621503",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T12:03:19.749350",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "body_part_detected": null,
+      "body_part_confidence": null
+    },
+    {
+      "id": "8f8cb2ea-d925-4143-91ec-70c879956c73",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T16:17:26.906612",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "body_part_detected": null,
+      "body_part_confidence": null
+    },
+    {
+      "id": "2effc5e4-c46a-49ad-b94f-806fd89898f4",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T21:54:39.807398",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "f916dbe2-6b67-46ac-a651-0a6f363857ba",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T21:55:33.077388",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "2383d56d-8c5b-4b72-a265-f4a9f32c5669",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T21:55:59.538729",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "8ab82418-479b-40e1-ba8b-9fdd8094102d",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T21:56:19.586004",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "1e224e93-45a0-4756-b140-9a4295bc9544",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T22:23:51.053830",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "9fb16da6-0ab2-4ac0-ac08-b5c7552bb223",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T22:29:17.522209",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null
+    },
+    {
+      "id": "792d5221-e7e5-49a4-80a2-3bfcd51cc9e2",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T23:20:00.127211",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "densenet_confidence": 0.8460137397050858
+    },
+    {
+      "id": "d564eac7-df70-43df-a9cd-14b4f212ec5b",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T23:20:09.140805",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "densenet_confidence": 0.8615024387836456
+    },
+    {
+      "id": "f9e79488-a110-40bb-b5e2-4e1f60f15b21",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T23:20:20.906343",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "densenet_confidence": 0.9929664782248437
+    },
+    {
+      "id": "cbf06c75-1c88-409d-b7e4-23f34778b2c1",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2025-11-04T23:24:46.215277",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "6bd49456-c14d-488b-9372-daef2ae0764d",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T23:25:11.951046",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "96a6cec8-ba43-4d03-9971-79084a6bb39a",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T23:27:55.965964",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "20de15f7-d6fa-41dc-83b5-a3422e43a24f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T23:30:30.501058",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "c4dadb43-6de6-4b9c-8d56-cf3b08dc2539",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-04T23:31:03.273413",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "159032d5-00ac-4a48-97d9-a65caf66c140",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T23:31:36.440563",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "3caff517-2ba5-47ce-b941-f876df3997ab",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-04T23:32:23.966065",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "d5a1dc6e-ffb6-44df-a9c6-82c52ec4cede",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-05T09:16:46.839078",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "74b58e8d-6444-493c-b617-4b088297c6e5",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2025-11-05T09:27:32.850345",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "densenet_result": "No fracture",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "77e75bd6-fdbf-4abb-8188-22da6b3acc63",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.8,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 57.9,
+          "Bounding Box": [
+            210,
+            163,
+            243,
+            224
+          ],
+          "Fracture Area Ratio": 0.0104,
+          "Aspect Ratio": 0.54,
+          "Edge Proximity": 0.359,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.8 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 57.9%"
+        }
+      ],
+      "created_at": "2025-11-05T10:42:07.281951",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Elbow"
+    },
+    {
+      "id": "b7f4c974-8c38-4e15-96d5-1b7b7cf4e921",
+      "user_id": "fe5a854a-3d24-42f2-bb82-658c415df9bf",
+      "doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "patient_name": "Guru",
+      "created_at": "2025-11-22T11:36:46.376412",
+      "body_part": "Forearm",
+      "overall_grade": "Mild",
+      "fracture_count": 1,
+      "reviewed": true
+    },
+    {
+      "id": "e1bf37a2-e752-4b0b-a1f2-38538f4a1039",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 51.93,
+          "Bounding Box": [
+            137,
+            338,
+            173,
+            382
+          ],
+          "Fracture Area Ratio": 0.0094,
+          "Aspect Ratio": 0.82,
+          "Edge Proximity": 0.394,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 51.93%"
+        }
+      ],
+      "created_at": "2025-12-03T15:36:52.152901",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "7bed6b57-2e41-47ac-9b59-4b3e5115cd09",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.0,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 63.02,
+          "Bounding Box": [
+            62,
+            119,
+            85,
+            142
+          ],
+          "Fracture Area Ratio": 0.0059,
+          "Aspect Ratio": 1.0,
+          "Edge Proximity": 0.356,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.0 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 63.02%"
+        }
+      ],
+      "created_at": "2026-02-04T11:18:34.805615",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "ab1fdae8-b87f-4387-bb28-ab4533e70423",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-02-04T11:31:23.084385",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "8ed8afe5-604a-4759-b8f8-73002b11bcd2",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-15T12:15:51.373360",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "995f383b-86b2-49d2-9f52-783865ddb010",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-15T12:18:48.537296",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "a263f365-050e-4f2d-a487-e9b727cf3b46",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-15T12:20:47.938359",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "8884f9d7-ab11-45b5-b65f-dae48968d3b5",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-15T12:31:47.200673",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "6a137638-757f-4fd6-a84b-351917ea64bb",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-15T15:53:56.749247",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "1cec3614-83c1-4b04-8f26-d6a62da6225f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-15T15:56:39.009624",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "2927e8a8-c66a-4306-aa4d-c7b846224e1e",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-16T21:07:16.873771",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "2b993044-4520-49cb-8ca1-df8ae534bdd3",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-17T09:29:00.241917",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "01c8e900-2f06-478a-ad33-947d7cf39453",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-17T09:42:35.504412",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "eb8393b9-5e45-4178-91fc-65a91803c467",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-18T10:30:41.937969",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "c319951d-eca5-4f74-b45d-cc953a867d80",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-18T10:38:46.659287",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "8a89c9be-b621-4b6e-b747-3b30b1143bd5",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-18T12:06:33.615933",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "2f9bfd92-a589-43da-a85b-2593b77d1fc6",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T12:19:59.555227",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "8759d572-b790-4f9f-821d-2796ee2bcf46",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T12:28:03.668453",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "8e3ebc99-3f9e-4260-88d4-5157b6b3b3ae",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T12:32:58.364101",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "f2e0bc2d-bbe2-479d-bd4e-2890348280f8",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T12:58:36.914304",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "2f5f02e5-c0cd-4b2b-abc1-09bf4f5bed57",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T15:03:18.882775",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "3aa86b7a-9c14-43a9-8a87-674a4da72a4f",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T21:29:18.273815",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "b5a43044-4391-4224-b705-e1f894133195",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T21:32:03.787294",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "7353bfc3-6963-4e62-b645-6840f49d2e96",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-22T21:36:24.890151",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "82219026-b422-462c-88ce-8e7849b83314",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-23T17:07:06.098229",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "60c61bf2-10e9-4e40-b099-0b119b8e8327",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-24T09:17:40.715669",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "7045c1c8-211e-41bd-8d22-62194d744196",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-24T10:08:40.411008",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "4c21abd7-b034-4e49-9860-96ac36f9dd6d",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-26T21:18:18.423031",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "cf0895bb-61b9-410b-a9e3-e8cf9e54a93b",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-03-26T21:19:17.127698",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "3fe47c94-c506-45b9-a1b2-1bc4e1670f58",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:23:28.283676",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "1f08afe7-d961-47d6-9e18-20a1b256e042",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 55.55,
+          "Bounding Box": [
+            125,
+            368,
+            160,
+            408
+          ],
+          "Fracture Area Ratio": 0.0083,
+          "Aspect Ratio": 0.88,
+          "Edge Proximity": 0.316,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 55.55%"
+        }
+      ],
+      "created_at": "2026-03-26T21:23:40.563210",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "9a0059da-67ad-464f-8587-6596f9f62cbe",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:23:56.337052",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Humerus"
+    },
+    {
+      "id": "cd311d0c-9439-42b4-8b90-3454d4b7fdfc",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:24:09.236267",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "54821c51-a5ba-4284-ad99-52da66727a64",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:24:35.170043",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "cf29131c-1e4c-40eb-a480-c39f8b496002",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:27:34.913008",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Humerus"
+    },
+    {
+      "id": "d5077676-cb15-4150-8726-ef213415ffc0",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-26T21:28:14.107908",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Shoulder"
+    },
+    {
+      "id": "2eb63544-39fc-4dad-b56f-5333b4ae1667",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 1.0,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 50.86,
+          "Bounding Box": [
+            222,
+            124,
+            251,
+            151
+          ],
+          "Fracture Area Ratio": 0.0044,
+          "Aspect Ratio": 1.07,
+          "Edge Proximity": 0.272,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 1.0 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 50.86%"
+        }
+      ],
+      "created_at": "2026-03-26T21:32:29.191549",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Hand"
+    },
+    {
+      "id": "e696d604-bba0-4e89-b01f-a12c00180e24",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-03-30T08:50:51.846852",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "d4f127ff-a27a-4136-a7a9-80b4567c4fc3",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 55.55,
+          "Bounding Box": [
+            125,
+            368,
+            160,
+            408
+          ],
+          "Fracture Area Ratio": 0.0083,
+          "Aspect Ratio": 0.88,
+          "Edge Proximity": 0.316,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 55.55%"
+        }
+      ],
+      "created_at": "2026-03-30T08:51:07.007336",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "ff917ad1-1f0e-43c0-8931-299ceabe86af",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 55.55,
+          "Bounding Box": [
+            125,
+            368,
+            160,
+            408
+          ],
+          "Fracture Area Ratio": 0.0083,
+          "Aspect Ratio": 0.88,
+          "Edge Proximity": 0.316
+        }
+      ],
+      "created_at": "2026-03-30T09:08:28.991900",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "02576b4c-c4b0-4be0-9c23-82aa7882d46b",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 55.55,
+          "Bounding Box": [
+            125,
+            368,
+            160,
+            408
+          ],
+          "Fracture Area Ratio": 0.0083,
+          "Aspect Ratio": 0.88,
+          "Edge Proximity": 0.316
+        }
+      ],
+      "created_at": "2026-03-30T09:12:11.729610",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "2a867977-bdc3-4d31-90b1-f059662f4cba",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 55.55,
+          "Bounding Box": [
+            125,
+            368,
+            160,
+            408
+          ],
+          "Fracture Area Ratio": 0.0083,
+          "Aspect Ratio": 0.88,
+          "Edge Proximity": 0.316
+        }
+      ],
+      "created_at": "2026-03-30T09:35:40.215904",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "6106a9be-dcc0-43b2-89e1-8cf39101bd88",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279
+        }
+      ],
+      "created_at": "2026-03-31T09:08:00.361781",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "e705a7e8-3930-45ec-9c72-9351d76101d5",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-04-12T18:30:38.785944",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Humerus"
+    },
+    {
+      "id": "328e4b91-3072-4d80-8fdc-03d9419b267e",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-04-12T18:30:55.326692",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Humerus"
+    },
+    {
+      "id": "1e1f0db0-4be4-47f5-acce-be9b9468b523",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "No fracture detected",
+      "fracture_reports": [],
+      "created_at": "2026-04-12T18:31:11.295798",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "No fracture",
+      "detected_body_part": "Finger"
+    },
+    {
+      "id": "b96a27e0-cdb6-4cb8-bd18-47cf87dc3bb0",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-04-12T18:31:38.857777",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "f263a7d6-f9dd-4306-b6ed-d4d463c4bcdf",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279,
+          "Report Text": "Fracture 1 - Grade 1 (Mild)\nDisplacement: 0.9 mm\nJoint Involvement: No\nSoft Tissue Injury: None\nTreatment Suggestion: Conservative management (cast/splint)\nDetection Confidence: 56.16%"
+        }
+      ],
+      "created_at": "2026-04-12T18:40:50.746925",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "8f635b70-7858-42f2-a7a4-4be4fb6f5230",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279
+        }
+      ],
+      "created_at": "2026-04-12T18:43:03.009480",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "028d2181-87de-46a5-a95e-08e63fd5c24a",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "patient_name": "Anika",
+      "patient_email": "abc@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279
+        }
+      ],
+      "created_at": "2026-04-13T08:26:13.822088",
+      "reviewed": false,
+      "analyzed_by_doctor": "Lakshmi",
+      "analyzed_by_doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    },
+    {
+      "id": "261aab17-d558-45f5-8f9f-f88ab4d64d2a",
+      "user_id": "937e7d84-f5a6-4ad0-bfcd-07f5d9c3a717",
+      "patient_name": "Amritha",
+      "patient_email": "sahaana.sg@gmail.com",
+      "overall_grade": "Mild",
+      "fracture_reports": [
+        {
+          "Fracture Number": 1,
+          "Grade": 1,
+          "Grade Text": "Mild",
+          "Displacement (mm)": 0.9,
+          "Joint Involvement": "No",
+          "Soft Tissue Injury": "None",
+          "Treatment Suggestion": "Conservative management (cast/splint)",
+          "Detection Confidence (%)": 56.16,
+          "Bounding Box": [
+            123,
+            117,
+            148,
+            146
+          ],
+          "Fracture Area Ratio": 0.0034,
+          "Aspect Ratio": 0.86,
+          "Edge Proximity": 0.279
+        }
+      ],
+      "created_at": "2026-04-13T10:04:03.681976",
+      "reviewed": false,
+      "analyzed_by_doctor": null,
+      "analyzed_by_doctor_id": null,
+      "densenet_result": "Fracture detected",
+      "detected_body_part": "Forearm"
+    }
+  ],
+  "patients": [],
+  "doctor_patient_relationships": [
+    {
+      "id": "43025bd6-2d27-4067-9a04-88b9e342ea81",
+      "doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "patient_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "assigned_at": "2025-10-02T14:21:33.885011",
+      "collab_id": "D001P002"
+    },
+    {
+      "id": "de6f6bc1-9ad3-48bd-8137-96760f9b393e",
+      "doctor_id": "610389eb-c3f8-48b3-9d54-f43ef65836d4",
+      "patient_id": "fe5a854a-3d24-42f2-bb82-658c415df9bf",
+      "assigned_at": "2025-10-02T14:29:02.286513",
+      "collab_id": "D001P003"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "a3b3c847-430d-44dc-83e3-9498be4cfeb3",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "type": "report_reviewed",
+      "title": "Report Reviewed",
+      "message": "Your X-ray report from 2025-10-02 has been reviewed by your doctor.",
+      "report_id": "d9d69ffc-67e5-4af9-a2bb-016375249ebf",
+      "created_at": "2025-10-02T15:54:40.865551",
+      "read": true
+    },
+    {
+      "id": "29b175e0-8b4b-4554-bbc0-663427fe718b",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "type": "report_reviewed",
+      "title": "Report Reviewed",
+      "message": "Your X-ray report from 2025-10-02 has been reviewed by your doctor.",
+      "report_id": "7170d854-6c35-42b5-8a86-dede3202013c",
+      "created_at": "2025-10-03T08:44:11.206178",
+      "read": true
+    },
+    {
+      "id": "e608cca5-defb-47f6-949a-0f197ea7543b",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "type": "report_reviewed",
+      "title": "Report Reviewed",
+      "message": "Your X-ray report from 2025-10-02 has been reviewed by your doctor.",
+      "report_id": "d9d69ffc-67e5-4af9-a2bb-016375249ebf",
+      "created_at": "2025-10-03T09:24:20.524466",
+      "read": false
+    },
+    {
+      "id": "aa35fd52-aa28-41db-9202-b7495a75a36e",
+      "user_id": "c9dfb7cd-26c5-40a0-88e7-39baf28dfc7a",
+      "type": "report_reviewed",
+      "title": "Report Reviewed",
+      "message": "Your X-ray report from 2025-10-03 has been reviewed by your doctor.",
+      "report_id": "dbcdb4d1-cae9-4e88-922e-710853ddf554",
+      "created_at": "2025-10-10T14:17:04.579462",
+      "read": false
+    }
+  ]
+}
